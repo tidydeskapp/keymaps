@@ -1,0 +1,12 @@
+{
+  "id": "linux-us",
+  "name": "Linux (US)",
+  "description": "Keymap for Linux-to-Linux screenshare on a US keyboard: suppresses GNOME Activities overlay so the Super key passes through to the remote Linux desktop",
+  "matchSystemNames": ["Linux"],
+  "apply": [
+    { "gsettings": ["org.gnome.mutter", "overlay-key", ""] }
+  ],
+  "reset": [
+    { "gsettings_reset": ["org.gnome.mutter", "overlay-key"] }
+  ]
+}

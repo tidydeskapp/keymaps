@@ -1,0 +1,8 @@
+{
+  "id": "placeholder-windows-to-macos-us",
+  "name": "macOS (US) -- Placeholder",
+  "description": "Placeholder profile for Windows host connecting to a macOS remote. Pending Windows host support in Tidy Desk App.",
+  "matchSystemNames": ["macOS"],
+  "apply": [],
+  "reset": []
+}

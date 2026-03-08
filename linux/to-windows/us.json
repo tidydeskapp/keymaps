@@ -1,0 +1,12 @@
+{
+  "id": "windows-us",
+  "name": "Windows (US)",
+  "description": "Keymap for Windows screenshare on a US keyboard: suppresses GNOME Activities overlay so the Super key passes through to the remote Windows desktop",
+  "matchSystemNames": ["Windows"],
+  "apply": [
+    { "gsettings": ["org.gnome.mutter", "overlay-key", ""] }
+  ],
+  "reset": [
+    { "gsettings_reset": ["org.gnome.mutter", "overlay-key"] }
+  ]
+}

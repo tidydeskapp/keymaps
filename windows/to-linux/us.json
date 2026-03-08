@@ -1,0 +1,8 @@
+{
+  "id": "placeholder-windows-to-linux-us",
+  "name": "Linux (US) -- Placeholder",
+  "description": "Placeholder profile for Windows host connecting to a Linux remote. Pending Windows host support in Tidy Desk App.",
+  "matchSystemNames": ["Linux"],
+  "apply": [],
+  "reset": []
+}

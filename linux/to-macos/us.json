@@ -1,0 +1,14 @@
+{
+  "id": "macos-us",
+  "name": "macOS (US)",
+  "description": "Remaps keys for Mac screenshare on a US keyboard: swaps Super and Ctrl so Cmd shortcuts map to Ctrl, suppresses GNOME Activities overlay",
+  "matchSystemNames": ["macOS"],
+  "apply": [
+    { "gsettings": ["org.gnome.mutter", "overlay-key", ""] },
+    { "gsettings": ["org.gnome.desktop.input-sources", "xkb-options", "['ctrl:swap_lwin_lctl']"] }
+  ],
+  "reset": [
+    { "gsettings_reset": ["org.gnome.mutter", "overlay-key"] },
+    { "gsettings_reset": ["org.gnome.desktop.input-sources", "xkb-options"] }
+  ]
+}

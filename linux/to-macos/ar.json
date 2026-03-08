@@ -1,0 +1,16 @@
+{
+  "id": "macos-ar",
+  "name": "macOS (Arabic)",
+  "description": "Remaps keys for Mac screenshare on an Arabic keyboard: swaps Super and Ctrl so Cmd shortcuts map to Ctrl, sets Arabic input source, suppresses GNOME Activities overlay",
+  "matchSystemNames": ["macOS"],
+  "apply": [
+    { "gsettings": ["org.gnome.mutter", "overlay-key", ""] },
+    { "gsettings": ["org.gnome.desktop.input-sources", "xkb-options", "['ctrl:swap_lwin_lctl']"] },
+    { "gsettings": ["org.gnome.desktop.input-sources", "sources", "[('xkb', 'ara')]"] }
+  ],
+  "reset": [
+    { "gsettings_reset": ["org.gnome.mutter", "overlay-key"] },
+    { "gsettings_reset": ["org.gnome.desktop.input-sources", "xkb-options"] },
+    { "gsettings_reset": ["org.gnome.desktop.input-sources", "sources"] }
+  ]
+}
